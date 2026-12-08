@@ -6,7 +6,7 @@
   color: #484848;
   text-decoration: none;
   width: 360px;
-  min-height: 610px;
+  min-height: 622px;
   margin: 8px;
   padding: 32px;
   background: #fafafa;
@@ -88,10 +88,11 @@
 }
 
 .image {
-  height: 175px;
+  max-height: 175px;
+  max-width: 100%;
+  align-self: center;
   margin: 10px;
   margin-bottom: 20px;
-  box-shadow: 0 3px 3px 0px #c9c9c9;
 }
 
 .hidden {

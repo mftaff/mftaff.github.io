@@ -13,7 +13,7 @@ class EducationShowcase extends React.Component {
                 <div className={styles.grid}>
                     <SchoolShowcase
                         name={"University of Maryland"}
-                        title={"B.S Physics"}
+                        title={"B.Sc. Physics with High Honors"}
                         location={"College Park, MD"}
                         imgSrc={umdLogo}
                         gpa={"3.8"}
@@ -40,7 +40,7 @@ class EducationShowcase extends React.Component {
                         imgSrc={thinkfulLogo}
                         url={"https://www.thinkful.com/"}
                         target={"_blank"}
-                        year={"Jan 2018"}
+                        year={"Spring '18"}
                         status={"Graduated"}
                     />
                     <SchoolShowcase

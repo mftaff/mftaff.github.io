@@ -12,6 +12,6 @@ export default index
 export const Head = () => (
   <>
     <title>Meyer Taffel</title>
-    <meta name="Meyer Taffel" content="" />
+    <meta name="description" content="Geospatial & ML developer: UAS remote sensing, lidar, GIS, and machine learning products." />
   </>
 )

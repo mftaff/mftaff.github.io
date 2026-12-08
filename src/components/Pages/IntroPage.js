@@ -12,15 +12,13 @@ const IntroPage = () => (
         <SVGText text="Meyer Taffel"/>
 
         <h2 className={style.tagline}>
-            <span>Applied Physics</span>
-            <span className={style.spacer}> | </span>
-            <span>R&D</span>
+            <span>Geospatial Developer & Analyst</span>
         </h2>
         
         <div className={style.buttons}>
             <BorderedButton
                 to="/pursuits/"
-                name="Current Pursuits"
+                name="Highlights"
             />
         </div>
     </div>

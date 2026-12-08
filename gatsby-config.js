@@ -4,7 +4,7 @@
 module.exports = {
   siteMetadata: {
     title: "MeyerTaffel",
-    siteUrl: "https://www.yourdomain.tld"
+    siteUrl: "https://meyertaffel.com"
   },
   plugins: [
     "gatsby-plugin-sass",

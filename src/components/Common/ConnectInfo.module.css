@@ -9,6 +9,13 @@
   margin-bottom: 0;
 }
 
+.contact {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin: 1em 0;
+}
+
 .socials {
   display: flex;
   justify-content: right;
